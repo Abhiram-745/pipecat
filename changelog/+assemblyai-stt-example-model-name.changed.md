@@ -1,0 +1,1 @@
+- The AssemblyAI turn-detection example now names AssemblyAI-STT-3.7-Realtime-Agent, the model `AssemblyAISTTService` runs by default, in place of the retired Universal-3 Pro.
